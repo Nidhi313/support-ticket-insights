@@ -8,3 +8,4 @@ test:
 
 data:
 	python -m sti.load_bitext
+	python -m sti.fetch_issues supabase/supabase

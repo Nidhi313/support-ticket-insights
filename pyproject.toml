@@ -12,6 +12,7 @@ dependencies = [
     "python-dotenv",
     "datasets",
     "pytest",
+    "requests",
 ]
 
 [tool.setuptools.packages.find]
