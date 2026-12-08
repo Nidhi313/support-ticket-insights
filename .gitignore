@@ -13,3 +13,7 @@ dist/
 # Data
 data/raw/*.csv
 .idea/
+
+# Data (local only)
+data/labels/gold_50.csv
+data/out/
