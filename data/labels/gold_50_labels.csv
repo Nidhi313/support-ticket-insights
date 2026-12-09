@@ -1,51 +1,51 @@
 number,issue,area,urgency,mood,quote
-35790,,,,,
-35889,,,,,
-36046,,,,,
-36073,,,,,
-36089,,,,,
-36251,,,,,
-36504,,,,,
-36571,,,,,
-36879,,,,,
-37082,,,,,
-37373,,,,,
-37497,,,,,
-37518,,,,,
-39006,,,,,
-39456,,,,,
-40370,,,,,
-41027,,,,,
-41261,,,,,
-41309,,,,,
-41334,,,,,
-41458,,,,,
-41502,,,,,
-41591,,,,,
-42413,,,,,
-43216,,,,,
-43310,,,,,
-43361,,,,,
-43487,,,,,
-43637,,,,,
-43738,,,,,
-43800,,,,,
-44934,,,,,
-45269,,,,,
-45482,,,,,
-45780,,,,,
-45904,,,,,
-46547,,,,,
-46821,,,,,
-47781,,,,,
-48335,,,,,
-48854,,,,,
-50155,,,,,
-50312,,,,,
-51237,,,,,
-51877,,,,,
-52277,,,,,
-52384,,,,,
-53810,,,,,
-53825,,,,,
-54801,,,,,
+35790,Local edge functions fail to set up when mirroring a project locally.,edge_functions,low,frustrated,"Every time that I have tried to create branches for my supabase project using docker, the edge functions were not set up correctly."
+35889,Local Studio shows wrong Postgres port; CLI shows the correct one,studio,low,neutral,"Not the end of the world, turns out the one in the CLI is correct and the browser studio is incorrect, I thought someone should know."
+36046,Supabase client state breaks after tab suspension; auth and realtime stop working,auth,medium,neutral,The only reliable recovery is to **fully recreate the Supabase client via `createClient()`**
+36073,"Self-hosted Docker init scripts don't create base tables, dependent services fail",self_hosted,medium,neutral,"ERROR: relation ""users"" does not exist"
+36089,Dead link in replication documentation,docs,low,neutral,"This second link is dead and needs updating to a correct link, or the parent documentation needs refactoring to describe how to do it"
+36251,Dashboard shows two download buttons; user suggests keeping only one,studio,low,neutral,"why not just keep one button, it looks verbose to me"
+36504,Self-hosted install can't create users; Kong can't reach auth service,self_hosted,medium,neutral,"Unable to create a new user, logs say unable to hit admin/users"
+36571,Self-hosted Supavisor ignores POSTGRES_HOST and always connects to default db,self_hosted,medium,neutral,Set .env file option `POSTGRES_HOST` to my custom postgresql service
+36879,the new table and new schema buttons in the dashboard aren't working.,studio,medium,neutral,The buttons to make a new table and a new schema in the Supabase dashboard aren't working anymore.
+37082,Project blocked after clicking backup,platform,high,frustrated,Subject: URGENT: My Project Is Blocked After Clicking Backup
+37373,Self-hosted Studio log viewer shows empty logs in newer image versions,self_hosted,medium,neutral,"However, after this fix, the log interface remains completely empty."
+37497,OAuth succeeds but profile trigger failure shows misleading auth error,auth,low,neutral,This misleading error message causes developers to debug authentication when the real issue is user profile creation logic.
+37518,Can't sign in to supabase.com; session times out,platform,high,frustrated,Login Impossible - Session timed out
+39006,Dashboard shows console warnings when loading tables and users pages,studio,medium,neutral,when loading tables and users
+39456,Wrong notation for SvelteKit for `.env` variables,docs,low,neutral,- `PUBLIC_VITE_SUPABASE_PUBLISHABLE_KEY`
+40370,Blog share buttons link to /blog/undefined instead of the post,other,low,neutral,"Click a share button—the generated share links to `https://supabase.com/blog/undefined`, which 404s."
+41027,Management API function_logs queries fail silently for ranges over 48 hours,platform,medium,neutral,Other logs return without issue for the same time ranges
+41261,CLI db pull fails with ECONNREFUSED connecting to database over IPv6,database,medium,neutral,`[sql_e12dd29]: Executing query failed: connect ECONNREFUSED 2a05:d014:1c06:5f10:76be:bd6a:adf0:5a5a:5432`
+41309,Before-user-created hook sends wrong user ID for OAuth/SSO signups,auth,medium,neutral,"This makes the webhook unreliable for its primary use case: creating related records (e.g., profiles) with foreign key relationships to auth.users.id."
+41334,"Edge Functions truncate CORS allow-headers in preflight, blocking custom headers",edge_functions,medium,frustrated,"As a result, the browser blocks the actual request with a CORS error before it ever reaches the Edge Function."
+41458,Auth SSR docs pages linked from guides are missing,docs,low,neutral,missing these pages
+41502,Azure auth guide still uses old terminology; user suggests Microsoft Entra ID,docs,low,neutral,"Microsoft Entra ID is the new name for Azure AD, but this page still says “Azure AD,” which can confuse developers and make the guide feel outdated. For end users, “Azure AD” is admin/developer terminology—Microsoft recommends using “Sign in with Microsoft” in the UI instead."
+41591,Signups get stuck when verification emails fail; no retry or recovery path,auth,medium,neutral,This results in **onboarding being completely halted** during SMTP outages or rate limiting events.
+42413,Self-hosted pg_cron fails when POSTGRES_DB isn't the default name,self_hosted,medium,neutral,"It's not currently possible to use pg_cron when POSTGRES_DB is set to any value except the default ""postgres""."
+43216,Supabase unreachable for users on Jio ISP in India,platform,high,frustrated,Supabase is not working in the India region on JIO ISP and it is the biggest ISP in India.
+43310,All Edge Functions hang indefinitely while REST API responds normally,edge_functions,high,neutral,This suggests the Edge runtime for existing functions is not responding even though the gateway is reachable.
+43361,Locked out of account; GitHub login shows empty account without project,platform,high,frustrated,"When I try to log in, I am told my account is linked to GitHub."
+43487,Docs mix up database size and disk size for free plan limits,docs,low,neutral,Row name is **Database Size** but paid plans use term _disk size_.
+43637,Replace deprecated mutable refs in Studio editor components,studio,low,neutral,Removed Mutable Ref Object
+43738,Self-hosted Studio can't save analytics/logs queries,self_hosted,low,neutral,It's not currently possible to save an analytics/logs query.
+43800,SMTP settings form wrongly says rate limit will increase when already enabled,studio,low,neutral,"However, the rate limit is only set during the initial enable transition, so the message and the submit behavior are out of sync in this scenario."
+44934,"Table Editor view definition drops security_invoker, risking RLS bypass on re-run",studio,high,neutral,"In the Table Editor, the **Definition** view renders a `CREATE VIEW ... AS ...` statement without the `security_invoker` reloption. If that SQL is opened in the SQL Editor and re-run as `CREATE OR REPLACE VIEW`, the view can be recreated without `security_invoker`, which changes its security behavior."
+45269,Self-hosted Studio AI Assistant ignores OPENAI_BASE_URL and calls OpenAI instead,self_hosted,medium,neutral,This strongly suggests Studio is still attempting authentication against OpenAI rather than honoring `OPENAI_BASE_URL`
+45482,Lost dashboard access to project; needs recovery or transfer to current account,platform,high,frustrated,Please prioritize as this is blocking production work.
+45780,Can't log in to Supabase dashboard,platform,high,neutral,Dashboard login failed
+45904,"Data API keeps stale exposed schemas, PostgREST schema cache fails",database,high,neutral,This breaks the Data API entirely because PostgREST fails schema-cache loading with SQLSTATE `3F000` before serving RPC requests.
+46547,Studio Auth Users UI has async store race conditions after unmount,studio,low,neutral,"If the UI is rapidly toggled or the user navigates away before the `await` finishes, this triggers late store mutations that can cause the UI to fall out of sync with the actual active view, or trigger zombie re-renders in listening components."
+46821,App can't reach Supabase; ERR_NAME_NOT_RESOLVED blocks login,platform,high,neutral,My app is unable to fetch supabase to login.
+47781,"Project won't start (Spanish, no details given)",platform,medium,neutral,no inicia proyecto
+48335,Spam post unrelated to Supabase,other,low,neutral,"Monopoly GO Free Dice Links 2026: Your Daily Guide to Free Rolls, Rewards, and Smarter Play"
+48854,"Ten marketing site images missing from repo, 404 in production",other,low,neutral,"Ten images referenced from `apps/www` are not committed to `apps/www/public`, so they 404 in production."
+50155,Branching API docs list only 500 errors; diff GET needs write scope,docs,low,neutral,Two gaps in how the Branching surface of the Management API is described.
+50312,Inspect docs page lists deprecated CLI commands and broken links,docs,low,neutral,and most of those links a broken
+51237,Project restore stuck for a long time,platform,high,neutral,Project restore has stacked for a long time
+51877,Self-hosted Studio MCP endpoint allows unauthenticated SQL execution as superuser,self_hosted,high,neutral,The `handler` in `/api/mcp/index.ts` has **zero authentication checks**.
+52277,Docs link-checker test scans whole page when article selector missing,docs,low,positive,Happy to open a PR to scope non-guide docs pages to main in articleSelectorForPagePath if that's helpful!
+52384,SMTP docs example sends port as number; API expects string,docs,low,neutral,Change the documentation to send the port as a string.
+53810,Table Editor shows no tables on mobile; works on desktop,studio,low,neutral,No tables shows on table page on mobile but shows fine on dekstop
+53825,"Studio duplicate function truncates multi-word argument types, breaking signature",studio,medium,neutral,Studio's **Duplicate function** action does not preserve argument types that contain more than one word.
+54801,Schema Visualizer slow on large schemas; columns query re-runs per table,studio,low,neutral,The Schema Visualizer takes several seconds to show its first table on a schema with a few hundred tables.
