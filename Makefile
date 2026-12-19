@@ -1,4 +1,4 @@
-.PHONY: install test data gold
+.PHONY: install test data gold label app-data
 
 install:
 	pip install -e .
@@ -12,3 +12,9 @@ data:
 
 gold:
 	python -m sti.make_gold
+
+label:
+	python -m sti.label_tool
+
+app-data:
+	python -m sti.build_app_data

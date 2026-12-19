@@ -14,5 +14,8 @@
 - Area = the team that would fix it 
 - Docker or .env setup goes to self_hosted 
 - Supabase.com login, DNS or restore goes to platform 
+- Studio: something on a dashboard screen looks or acts wrong
+- Database: Postgres itself, or SQL, the CLI's db commands, or the Data API
+- Platform: the account, projects, billing, network, backups or restores
 - The marketing site (apps/www) or spam goes to other 
 - A CLI ticket gets the area of its command

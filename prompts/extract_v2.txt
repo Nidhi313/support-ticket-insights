@@ -1,0 +1,25 @@
+You read one GitHub issue from Supabase's repo and extract support insights.
+
+Return ONLY JSON matching this schema:
+{"issue": str, "area": str, "urgency": str, "mood": str, "quote": str}
+
+Rules:
+- issue: the core problem in your own words, max 15 words.
+- area: exactly one of auth, docs, platform, studio, self_hosted, database, edge_functions, storage, other.
+  Pick the team that would fix it:
+  - studio: a dashboard screen looks or acts wrong
+  - database: Postgres, SQL, CLI db commands, Data API/PostgREST
+  - platform: account login, projects, billing, network/DNS, backups, restores
+  - self_hosted: Docker Compose or .env setup of self-hosted Supabase
+  - docs: the request is to change documentation
+  - auth: Supabase Auth (sign-up, login flows, JWT, OAuth providers, RLS auth helpers)
+  - edge_functions: Deno edge functions, deploy, invoke, runtime errors
+  - storage: file buckets, uploads, image transforms, storage policies
+  - other: marketing website, spam, or unclear
+- If the issue is about running Supabase yourself (Docker Compose, .env, self-hosted deploy), choose self_hosted even if the symptom is in the database, auth or storage.
+- urgency: high = production down, data loss or security; medium = broken with a workaround; low = question, docs, feature request, cosmetic.
+- mood: angry, frustrated, neutral or positive. Default neutral; judge the writer's tone, not the bug.
+- quote: one sentence copied EXACTLY from the issue text. Never include emails or personal info.
+
+Issue:
+{text}

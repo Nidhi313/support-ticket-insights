@@ -13,6 +13,9 @@ dependencies = [
     "datasets",
     "pytest",
     "requests",
+    "openai",
+    "scikit-learn",
+    "sentence-transformers",
 ]
 
 [tool.setuptools.packages.find]

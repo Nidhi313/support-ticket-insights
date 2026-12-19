@@ -1,0 +1,273 @@
+number,issue,area,urgency,mood,quote
+54807,Sensitive columns leak in Table Editor foreign key previews and masks incorrectly,studio,medium,frustrated,Target `[SENSITIVE]` columns render in plaintext (and non-sensitive target columns get falsely masked) in `ReferenceRecordPeek`.
+54806,Management API SQL endpoints lack documentation of 125‑second query limit,docs,low,neutral,The two SQL endpoints of the Management API say nothing about how long a query can run.
+54801,Schema Visualizer delays first table display on large schemas,studio,medium,neutral,The Schema Visualizer takes several seconds to show its first table on a schema with a few hundred tables.
+54798,OAuth2 security scheme declared but not referenced in Management API OpenAPI docs,docs,medium,neutral,"The Management API OpenAPI document at `https://api.supabase.com/api/v1-json` declares an `oauth2` security scheme with 26 scopes, but no operation references it."
+54797,GitHub integration ignores pg-delta transaction=false directive causing migration failures,platform,medium,neutral,The GitHub integration runs every migration file inside one transaction and ignores the `-- pg-delta: transaction=false` directive.
+54773,"Self-signed certificate steps set wrong group, preventing Kong from reading the key",self_hosted,medium,frustrated,"nginx: [emerg] cannot load certificate key ""/home/kong/server.key"": BIO_new_file() failed (SSL: error:8000000D:system library::Permission denied:calling fopen(/home/kong/server.key, r) error:10080002:BIO routines::system lib)"
+54771,HTTPS guide omits Caddy usage for PROXY_DOMAIN variable,docs,low,neutral,Step 1 of the HTTPS guide says:
+54744,update.sh reintroduces merge conflicts after manual resolution,self_hosted,medium,neutral,Running `update.sh` again recreates the conflict.
+54720,Bulk create example uses invalid bare return causing SyntaxError,docs,low,neutral,SyntaxError: 'return' outside function
+54719,"Need guidance on storage RLS policies, signed URL revocation, and upload expiration.",storage,medium,neutral,"Can the postgres role in the hosted SQL Editor create and drop RLS policies on storage.objects, even when the table is owned by supabase_storage_admin?"
+54714,Frontmatter title duplicates subtitle on LlamaIndex integration page,docs,low,neutral,"In apps/docs/content/guides/ai/integrations/llamaindex.mdx, the frontmatter title is identical to the subtitle"
+54712,"Documentation lists 1000 vectors batch size, but API limits to 500",docs,low,neutral,Error: Vector batch size must be between 1 and 500 items
+54709,Realtime guide uses incorrect PostgREST RPC endpoint for broadcasts,docs,low,neutral,The guide does not create this PostgREST RPC.
+54698,Documentation example fails when JSON contains apostrophes,docs,low,neutral,The example that updates hosted email templates wraps its JSON body in shell single quotes.
+54696,Remote type-generation command outputs wrong filename causing import failure,docs,low,neutral,The remote type-generation command redirects to `database.types.py`.
+54693,Import map example contains invalid JSON due to leading comment line,docs,low,neutral,The `import_map.json` example includes `# /function-one/import_map.json` as its first line inside the JSON block.
+54690,Disk change dialog miscalculates IOPS cost when switching from io2 to gp3,studio,medium,neutral,"When you change a disk from io2 to gp3 in Project Settings → Compute and Disk, the Review changes dialog leaves 3,000 IOPS out of the current io2 IOPS cost."
+54684,Column privileges page locks up with no error when Apply fails,studio,medium,neutral,"No error appears, and the page stays in its loading state."
+54683,SQL Editor autocomplete fails for quoted table names that are keywords,studio,medium,neutral,"SQL Editor autocomplete gives no column suggestions for a table whose quoted name is a SQL keyword, such as ""Order"" or ""Group""."
+54679,Unknown reference URLs return HTTP 200 instead of 404,docs,medium,neutral,"Return `404` for unknown reference sections, as the Management API reference already does, while existing section URLs keep working."
+54671,Documentation still describes removed User-Agent markdown negotiation and outdated llms.txt behavior,docs,low,neutral,"User-Agent-based markdown negotiation was deliberately removed (#47770), but the doc still describes it as active"
+54670,Documentation incorrectly states troubleshooting output files are .md instead of .mdx.,docs,low,neutral,"In `apps/kb/AGENTS.md` under **Federated troubleshooting content**, line 96 still states that federated troubleshooting files are intentionally written as `.md` rather than `.mdx`."
+54669,REST API returns 400 Bad Request for public table despite correct auth and permissions,database,medium,neutral,My Supabase REST API returns HTTP 400 Bad Request with a plain-text response when accessing public.gxb_memos.
+54668,Edge Functions experience periodic 30‑50x latency spikes each minute,edge_functions,medium,neutral,In seconds :00 to :04 of every minute it took 650–950 ms. 30-50x slower.
+54658,Security review uncovered numerous unpatched dependency vulnerabilities in the repo.,other,medium,neutral,I ran an independent security review of supabase/supabase at commit `b44e9867a93b70e33fba2079be73d00cf219e1b9` and found 36 dependency advisories on 23 packages.
+54647,Python docs example uses int instead of UUID for get_user_by_id,docs,medium,neutral,The Python reference example for `get_user_by_id()` cannot run as written.
+54641,Documentation snippet contains an extra comma causing a SQL syntax error,docs,low,neutral,"Postgres returns `ERROR: syntax error at or near "")""`."
+54620,"Data API becomes unresponsive after Warp timeout kills, requiring restart",platform,high,neutral,The Data API stops serving requests and does not recover.
+54614,"Saving a function via UI resets STRICT, PARALLEL, COST, LEAKPROOF, and ROWS attributes.",studio,medium,neutral,"saving a function in database > functions drops `STRICT`, `PARALLEL` and `COST`, even when nothing was changed."
+54611,Self-hosted .env defaults enable phone sign-up without OTP confirmation,self_hosted,high,neutral,`docker/.env.example` ships with:
+54608,Self-hosted OAuth guide uses incorrect env var for skipping nonce check,self_hosted,medium,neutral,Auth does not read that name.
+54600,Add documentation guidance for testing Row Level Security when adding private tables,docs,low,positive,Add Row Level Security policies for new tables exposed to the app.
+54598,Add documentation for testing concurrent writes with two sessions,docs,low,positive,The testing overview covers database and application tests.
+54597,Documentation lacks guidance for overlapping app deployments during schema migrations,docs,low,neutral,A deploy may still fail when an old application instance and the new schema overlap.
+54596,Add guidance on required test workflow alongside branching integration check,docs,low,neutral,Could we point teams at their own required behavior check alongside the integration check?
+54595,Add link to pgTAP policy test in production security checklist documentation,docs,low,positive,The RLS bullet explains which setting to enable.
+54591,"formatMs and formatDuration produce invalid time strings like ""1m 60s""",other,medium,neutral,"`formatMs` (and `formatDuration`, which delegates to it) in `packages/ui-patterns/src/Trace/utils.ts` can emit ""1m 60s"" or ""1h 60m"" when the remainder seconds or minutes round up to `60`."
+54585,Docs reference outdated Laravel Breeze version for Laravel 13 projects,docs,low,neutral,"The Laravel quickstart installs Laravel Breeze, which is for Laravel 11 and prior"
+54582,Documentation incorrectly calls SOC 2 a certification and contains several typos.,docs,low,neutral,"The main one is in the FAQ under ""How often is Supabase SOC 2 audited?""."
+54580,Documentation shows incorrect SMTP config example causing validation errors,docs,low,neutral,The example should use a config section and fields that the CLI accepts.
+54579,Docs lack Edge Functions request and response body size limits,docs,low,neutral,The Edge Functions limits page does not state the maximum request body size or the maximum response body size.
+54547,Swift JSON insert example uses Kotlin syntax and doesn't compile,docs,low,neutral,The Swift tab for inserting JSON uses Kotlin declarations:
+54545,"SendGrid example typo uses 'cont' instead of 'const', causing TypeScript error",docs,low,neutral,The SendGrid example declares the confirmation URL with `cont` instead of `const`:
+54543,Google Colab install snippet missing shell prefix causing syntax error,docs,low,neutral,The install step asks readers to paste this into a Colab code cell:
+54528,Dashboard cannot save custom reset password email template,auth,medium,neutral,Failed to validate template: Unable to reach the server. Please check your network or try again later.
+54504,RSS feed timestamps incorrectly show -0700 offset instead of UTC,other,medium,neutral,The RSS feeds on supabase.com label timestamps as `-0700` even though the generator formats them in UTC.
+54491,Project remains in “Coming up” due to tenant not found errors,platform,high,neutral,My project radar-homologacao (ref tzwvhotjmgqzvmdmzhtj) was created on December 2 at 19:01 UTC in São Paulo (sa-east-1). It remains in “Coming up”.
+54455,Features page uses incorrect Open Graph URL pointing to customers page,other,low,neutral,The `/features` page sets its Open Graph `url` to `/customers` in `apps/www/pages/features.tsx`.
+54452,Add ReferencedBy index to postgrest-typegen for incoming foreign keys.,other,low,neutral,"Emit the reverse index next to `Relationships`, for example:"
+54451,PostgREST typegen lacks customizable type mapping and schema-split output,database,low,neutral,The output is also one file for all schemas.
+54449,Supabase SSR docs lack guidance for Next.js 16 Cache Components,docs,low,neutral,"Next.js 16 apps increasingly run with Cache Components (`cacheComponents: true`, which the `with-supabase` template on Vercel already sets), and the Supabase SSR docs don't cover it."
+54401,Toggling a table in a publication clears filters and column lists on other tables,studio,medium,neutral,toggling a table on or off in a publication (database > publications) removes the row filter and column list from every other table in that publication.
+54400,Table list hidden in Table Editor on mobile browsers,studio,low,neutral,"The list of existing tables should be visible below the ""+ New table"" button on mobile view."
+54387,CONFIG.md rate limit settings are outdated and missing client header configuration,self_hosted,medium,neutral,"The Auth rate limit rows in `docker/CONFIG.md` don't match Auth v2.199.0, the version in `docker-compose.yml`:"
+54371,Reset branch action does not delete data on persistent branches,studio,medium,neutral,Are you sure you want to reset the ... branch? All data will be deleted.
+54370,"Edited seed files aren't re-executed on persistent branches, causing inconsistent data.",platform,medium,neutral,The docs don't describe this.
+54357,Frequent Data API outages requiring project restart on free plan,platform,medium,frustrated,"Recurring REST API outages (PGRST002 and 504) on a Free-plan project — 9 incidents in 11 weeks, only a restart recovers it"
+54346,Multiple Python guide examples contain syntax errors and incorrect method names,docs,low,neutral,"Five Python examples in the guides raise `SyntaxError` when run as written, and one calls a method that doesn't exist in the Python client:"
+54294,"Studio drops quotes for mixed-case enum types, causing SQL copy failures",studio,medium,neutral,"When a column uses a custom enum whose name has uppercase letters, the table Definition view in Studio shows the type name without double quotes."
+54290,Updater overwrites existing .env keys due to unsupported spacing or colon syntax,self_hosted,medium,neutral,"The updater recognizes both Compose assignment forms, keeps the existing values and continues appending genuine new keys."
+54278,Default .env disables docker-compose.override.yml causing overrides to be ignored,self_hosted,medium,neutral,The default deployment should keep Docker Compose's normal behavior: load docker-compose.yml plus docker-compose.override.yml when it exists.
+54261,RUM guide examples contain syntax errors and missing sample data,docs,low,neutral,The RUM guide examples have three problems that stop them from running as written:
+54257,Self-hosted Studio fails querying auth_audit_logs due to missing CTE and cast error,self_hosted,medium,neutral,"In self-hosted Supabase (Docker + Logflare Postgres backend), querying `auth_audit_logs` from Studio (e.g. Logs Explorer template or Auth Audit Logs) always fails with:"
+54255,Undecodable row during streaming halts replication for all tables,platform,medium,neutral,"During streaming, a single row that ETL can't decode stops replication for **every table** in the pipeline."
+54254,"Docs Ask AI truncates long questions, removing user input before model call",docs,medium,neutral,"When a question in Docs Ask AI is longer than about 4,700 characters, for example a question with a pasted error log, the question is removed before the model call."
+54248,Unexpected error with no details causing complete failure,other,medium,angry,it's not working at all!!!
+54242,Documentation still references removed supabase-js v1 APIs.,docs,low,neutral,Both pages reference supabase-js v1 APIs that no longer exist in v2:
+54230,SAML key generation command fails on macOS and certain OpenSSL versions,self_hosted,medium,neutral,The self-hosted SAML guide's key generation command only works on some OpenSSL versions:
+54229,Request temporary lift of cached egress restriction causing store downtime,platform,high,neutral,"My online store is down for customers: every request returns 402, so products cannot load and no one can place orders."
+54228,Signup fails due to missing expires_at column in auth.one_time_tokens table,auth,medium,neutral,"Database error creating confirmation token: ERROR: column ""expires_at"" of relation ""one_time_tokens"" does not exist (SQLSTATE 42703)"
+54209,Table Editor incorrectly offers Is Identity for non-integer column types,studio,medium,neutral,"The Table Editor offers **Is Identity** for column types that aren't integers, as long as the type name contains ""int""."
+54190,Docs example uses req.json() causing error with GET request,docs,medium,neutral,"req.json() on a request with no body throws, so the function fails before it calls Llamafile."
+54187,update.sh records branch name causing subsequent updates to apply nothing,self_hosted,medium,neutral,"`docker/update.sh` records the ref it updated to in `.supabase-version`, and uses it as the merge base for the next update."
+54180,"Demo API keys in .env.example expire in 2027, breaking future self-hosted setups",self_hosted,medium,neutral,"The demo `ANON_KEY` and `SERVICE_ROLE_KEY` in `docker/.env.example`, and their copies in `apps/studio/.env`, have ""exp"": 1799535600, which is **2027-01-09 23:00 UTC**."
+54177,Admin cannot log in to the dashboard,auth,medium,neutral,ADMIN LOGIN UNABLE
+54176,Admin cannot log in to the LA Academy Supabase project,auth,high,neutral,UNable to  do admin login in LA ACADEMY
+54166,Guide uses non-existent gis schema causing table creation failure,docs,medium,neutral,Supabase does not have a `gis` schema.
+54162,Add knowledge base guide for migrating users from Clerk to Supabase Auth,docs,low,neutral,"I'd like to write a /kb guide for that, following the Auth0 one."
+54160,Restore from dashboard remains in COMING_UP state for over 48 hours,platform,high,frustrated,Project stuck in `COMING_UP` for 48+ hours. Restore triggered from the dashboard (after free-tier auto-pause) never completes.
+54154,RustFS service lacks restart policy and does not auto-restart after crash or reboot,self_hosted,medium,neutral,"If RustFS exits, or the host reboots, it stays stopped."
+54151,Icon-only search buttons lack accessible names on events page,studio,low,neutral,"Screen readers announce both as an unnamed ""button"", so their purpose is not conveyed to assistive-technology users."
+54150,Google OAuth fails due to missing email_optional column in auth.flow_state,auth,high,frustrated,Google OAuth authentication is failing in my Supabase project with a 500 Internal Server Error.
+54140,Cron editor misclassifies jobs with multiple SQL statements as single database function,studio,medium,neutral,"The cron job editor decides a job is a ""Database function"" job if `select schema.fn()` shows up anywhere in its command, even when there's more SQL around it."
+54135,Storage RLS policy fails with non-UUID subject IDs,storage,medium,neutral,"ERROR:  invalid input syntax for type uuid: ""clerk_user_123"""
+54097,OAuth audit query in guide uses non‑existent columns after schema change,docs,medium,neutral,The OAuth token security guide includes an audit query that fails against the auth schema:
+54095,Realtime guide code snippets are outdated and fail to compile or run,docs,low,neutral,"Several of these snippets don't compile or don't run with the current clients (supabase-kt 3.9.0, supabase-py 2.34.1)."
+54093,Docs search links point to incorrect heading anchors causing navigation failures,docs,medium,neutral,"Docs search results can link to fragments that do not match the rendered heading ID, so the page does not scroll to the matched section."
+54075,"Auth and REST API return HTTP 521 after project restart, blocking admin access",platform,high,neutral,"Our project noseuritmo (project ref uxjgvtzxoswchhsiwcwf) is marked as active, and direct SQL queries succeed. However, both Auth (/auth/v1/settings) and the REST API (/rest/v1/routines) return HTTP 521 after we restarted the project."
+54066,Edge Functions fail WebSocket upgrades and HTTP/1.1 streaming with nginx override,self_hosted,medium,neutral,WebSockets don't connect.
+54064,"Self-hosted SAML guide mismatches Auth behavior in name_id_format, provider, claims, rate limit",docs,low,neutral,Four details don't match what Auth does:
+54062,Self-hosted auth hooks guide creates table without enabling Row Level Security,self_hosted,low,neutral,The Custom Access Token example creates a `public.user_roles` table without enabling Row Level Security.
+54060,Test OTP expiration setting ignored in self-hosted Supabase,self_hosted,medium,neutral,"Both return 200, and the second one returns an access token, although the date has passed."
+54051,Request to grant MAINTAIN permission on two tables to the postgres role,database,medium,neutral,"אבקש לאשר האם נתמכת הענקת MAINTAIN בלבד על שתי הטבלאות לתפקיד postgres (ללא WITH GRANT OPTION), מי מוסמך לבצע אותה והאם היא נשמרת לאורך עדכוני השירות."
+54048,Column-level security migration fails due to uuid vs text type mismatch,docs,low,neutral,The migration fails with:
+54047,Persistent PostgREST 504 errors causing API timeouts,database,high,neutral,Persistent PostgREST 504 PGRST003 errors on project wizbixbepaoyonmntcyb
+54038,Kotlin compose-auth snippet in Apple sign‑in guide fails to compile,docs,low,neutral,"The Kotlin compose-auth snippet has three compile errors against compose-auth 3.9.0, the latest release."
+54009,Duplicate .mjs files shown in Edge Functions Code tab,studio,low,neutral,"In the Supabase Dashboard, the Edge Functions → chat → Code tab displays duplicate entries for two `.mjs` files."
+54000,Docs lack instructions for generating types for custom schemas,docs,low,neutral,"The note under the JavaScript example says that `myschema` ""has to be present in the generated `Database` type"", but the page doesn't say how to get it there."
+53994,Pre-request function docs lack required SET search_path for SECURITY DEFINER.,docs,low,neutral,The pre-request function examples in the Securing your API guide use `SECURITY DEFINER` without setting a `search_path`.
+53952,"Storage RLS policies compare text owner_id with uuid, causing operator error",storage,medium,neutral,ERROR:  operator does not exist: text = uuid
+53942,User reports an unspecified bug after deploying their website,other,low,neutral,I just put my website online: https://my-website-kdry73vm8jpm.tanix.page
+53925,Studio misparses foreign key column names containing spaces or commas,studio,medium,neutral,"Studio parses that into:
+[""\""first name\"""", ""\""a"", ""b\"""", ""pid""]"
+53900,Auth quota HTTP 402 caused loss of persisted anonymous sessions,auth,high,frustrated,Our production project returned HTTP 402 on the Auth service with the restriction reasons exceed_cached_egress_quota and exceed_egress_quota.
+53892,"Database webhooks lack request signing, making them vulnerable to forgery",database,medium,neutral,Database Webhooks send an HTTP request from `supabase_functions.http_request` (pg_net) with whatever headers the webhook was configured with.
+53861,Fix duplicated words and typos in multiple blog posts,docs,low,neutral,A few blog posts contain duplicated words and typos:
+53845,SAML SSO guide's RLS example fails due to type mismatch and missing RLS enablement,docs,medium,neutral,The SAML SSO guide's `organization_settings` RLS example has several problems.
+53833,Delete policy example fails due to mismatched UUID and text types,storage,medium,neutral,ERROR:  operator does not exist: uuid = text
+53828,Cannot access original organization; login and billing authentication failing,auth,high,frustrated,We are experiencing a serious account-access issue with an existing Supabase account and organisation that were previously accessible and functioning normally.
+53825,Duplicate function loses multi-word argument types in Studio,studio,medium,neutral,Studio's **Duplicate function** action does not preserve argument types that contain more than one word.
+53813,Database password with unsafe characters causes 500 errors in Studio UI,self_hosted,medium,neutral,"When trying to self-host Supabase with an AWS RDS database, I have stumbled on a bug that made `/query` fetches fail with 500 and output JSON errors in yellow error boxes in the UI."
+53810,Table page not displaying tables on mobile devices,studio,low,neutral,No tables shows on table page on mobile but shows fine on dekstop
+53808,Tool discovery fails to return Supabase tools despite MCP being enabled,platform,low,neutral,"Supabase MCP is enabled in my v0 chat, but repeated tool discovery returns no Supabase tools."
+53798,Request to temporarily lift egress quota restriction to delete files,platform,medium,frustrated,"Hi Supabase team, my free project exceeded the cached egress quota because user profile images weren't compressed."
+53795,Laravel quickstart docs are out of sync with current Laravel skeleton,docs,low,neutral,The Laravel quickstart has drifted from what a new Laravel project looks like.
+53785,Edge function latency when reading request body first causes delayed response,edge_functions,medium,neutral,"matching row in the edge (gateway) logs. When the function reads the body to the end first, the same request gets its"
+53783,Table Editor discards edits made during a save when queue operations are enabled,studio,medium,neutral,"With Queue operations enabled, saving a batch in the Table Editor can discard changes made while the save is in progress."
+53780,User submitted an empty bug report template without details,other,low,neutral,A clear and concise description of what the bug is.
+53779,SQL Editor loses query results when expanded to full screen,studio,medium,neutral,"The editor opens full size with the query text, but the results are gone."
+53776,RLS guide policy example fails due to jsonb vs uuid type mismatch,docs,medium,neutral,ERROR:  operator does not exist: uuid = jsonb
+53764,Table Editor fails adding CHECK constraint when same-named constraint exists in another schema,studio,medium,frustrated,Failed to run sql query: ERROR: P0004: error creating column constraint: check condition cannot refer to other columns
+53733,Expo social auth examples missing uuid dependency in package.json,docs,low,neutral,Both Expo social auth examples import `uuid` at runtime:
+53731,SQL examples in docs contain invalid syntax causing parsing errors,docs,low,neutral,"Two SQL examples are not valid Postgres, so copying them into the SQL editor fails."
+53723,Docs guide shows invalid SQL for creating a role,docs,low,neutral,"The first code block in ""Create a custom role"" is not valid SQL:"
+53669,Docs need clearer steps for selecting a payment card and retrying overdue invoices,docs,low,neutral,The steps for setting a card as active refer to the card the reader wants to delete.
+53661,Public API URL unreachable despite healthy services,platform,high,neutral,"Chrome returns ""ERR_CONNECTION_TIMED_OUT"" when accessing both ""/rest/v1/"" and ""/auth/v1/health""."
+53656,Preview project's database authentication fails in dashboard,platform,high,neutral,Error: PlatformError
+53652,Cron job search in Studio treats % and _ as wildcards instead of literals,studio,medium,neutral,"Searching cron jobs by name in Studio does not escape `LIKE` wildcards, so `%` and `_` in the search term act as wildcards instead of literal characters."
+53643,Studio shows success messages before confirming actual file operation results,studio,medium,neutral,Studio announces success before verifying what the server actually changed.
+53634,"AI SQL route uses deprecated gpt-4.1 model, will break after Jan 14, 2027",platform,low,neutral,"OpenAI's deprecations page lists GPT-4.1 (`gpt-4.1-2025-04-14`) with a shutdown date of Jan 14, 2027 and `gpt-6-luna` as the replacement."
+53601,Early response not delivered when request body unread on Edge Functions,edge_functions,medium,neutral,"On hosted Edge Functions, if a function returns a response while the request body is still unread, the client never gets that response."
+53584,Realtime DELETE broadcasts use NULL topic due to using NEW instead of OLD,docs,medium,neutral,"On DELETE, NEW is NULL, so the topic is NULL."
+53548,CSV import misdetects numeric columns as text when chunk starts with empty cell,studio,medium,neutral,"When I import a CSV larger than 0.25 MB through Table Editor → New table → Import data from CSV, columns that only contain numbers are sometimes proposed as `text`."
+53512,Studio leaves defunct child processes under next-server in self-hosted Docker.,self_hosted,low,neutral,Five defunct child processes with the running Studio `next-server` process as parent; count stable across repeated checks.
+53485,React quickstart crashes when getClaims returns null after sign-out,auth,medium,neutral,"When there's no session, `getClaims()` returns `{ data: null, error: null }`, so this throws `TypeError: Cannot read properties of null (reading 'claims')`."
+53483,Sign Out throws TypeError and leaves account form displayed,auth,medium,neutral,Sign Out doesn't work.
+53469,Managed storage download returns HTTP 544 timeout for a single object,storage,medium,neutral,Managed Storage returns HTTP 544 for a single-object download
+53456,Hosted Auth rejects valid Gmail address during signup,auth,medium,neutral,"Email address ""testelogin@gmail.com"" is invalid"
+53440,Unidentified system files consuming most of the disk on a free hosted project,platform,medium,neutral,"After recovery, the dashboard showed 1.79 GB used of 2 GB, with Database approximately 90.2 MB, WAL 128 MB, and System approximately 1.6 GB."
+53423,OAuth callback returns HTTP 504 causing authentication outage,auth,high,frustrated,Production Auth outage — OAuth callback returns HTTP 504.
+53403,Collapsed Studio sidebar overflows and cannot be scrolled on small viewports,studio,medium,neutral,"When the Supabase Studio navigation sidebar is set to collapsed (icon-only) mode on smaller screen heights (or higher browser zoom levels), the navigation items overflow vertically past the bottom of the viewport."
+53401,"Fix grammar errors, typos, and unclear wording in a KB article",docs,low,neutral,"I spotted some grammar errors, typos, and some other wording that can be improved for greater clarity."
+53400,Placeholder chore template with no specific problem,other,low,neutral,A clear and concise description of what the chore is.
+53396,Typo in pgTAP guide using 'an' instead of 'a' before 'framework'.,docs,low,neutral,"""It is an framework which aims to simplify the error reporting during testing."""
+53395,User submitted an empty bug report template without describing a problem,other,low,neutral,A clear and concise description of what the bug is.
+53392,Exported schema images truncate column names with ellipsis,studio,medium,neutral,"In the Schema Visualizer, Export options → Download as PNG / Download as SVG produces images where most column names are cut off with an ellipsis, even when there is plenty of room in the table card."
+53391,Missing issue description provided,other,low,neutral,
+53376,Request for feedback on new Explorer and Notebooks feature,studio,low,neutral,Any bugs or issues that you run into while using the Explorer or Notebooks
+53341,Python docs examples use incorrect field names and data types for supabase-py v2,docs,medium,neutral,A few examples in the Python reference docs don't match how supabase-py v2 actually works.
+53338,Raw Admonition tags appear as plain text in CLI config documentation,docs,low,neutral,"The description of `local_smtp.enabled` in the CLI configuration reference displays `<Admonition type=""note"">` and `</Admonition>` as plain text."
+53283,"PostgREST rejects all JWTs with ""JWT issued at future"" causing 401 errors",database,high,frustrated,"PostgREST rejecting all JWTs with “JWT issued at future” — fixed by restart, but recurring for 2 months"
+53281,Kotlin docs use outdated supabase-kt API names causing compilation errors,docs,low,neutral,"A few Kotlin snippets still use supabase-kt 1.x names that 2.0 renamed, so they don't compile with current supabase-kt (3.9.0)."
+53191,Duplicating tables with generated columns fails due to missing OVERRIDING SYSTEM VALUE,studio,medium,neutral,"cannot insert a non-DEFAULT value into column ""id"""
+53178,User requests creation of a strict SQL function with unclear context,other,low,neutral,Informat Datebase Server 001 /Satpalapa2/
+53147,"Free project is unhealthy and database connection unavailable, needs recovery without data loss",platform,high,neutral,The dashboard opens directly to Unhealthy without any Resume or Restore button.
+53140,functions.update() removes STRICT flag from PostgreSQL functions,studio,medium,neutral,So editing a `STRICT` function through the Studio function editor silently changes it to a non-strict function.
+53124,Auto-renaming picks an existing filename after a numbered copy is deleted,studio,medium,neutral,Studio's Storage upload auto-renaming can generate a filename that already exists when there is a gap in the numbered copies.
+53116,"OAuth client secret displayed only once, easy to miss in Studio dashboard",studio,medium,neutral,The client secret is shown only once: after you create an OAuth app or regenerate its client secret.
+53114,"Project resize stuck for 14 hours, database unreachable",platform,high,frustrated,"Our project kdblieultimyyvmbpgeb (us-west-2) has been stuck in ""Resizing project"" (Nano → Micro) for more than 14 hours."
+53112,Studio shows Storage and returns 500 error when disabled locally,studio,medium,neutral,Storage is shown and fails with a 500 when Storage is disabled locally
+53109,Studio version helpers return NaN for architecture-prefixed Postgres versions,studio,low,neutral,These formats are already supported by `parseAppVersionKey` and covered in `apps/studio/hooks/misc/useSelectedProject.utils.test.ts`.
+53106,Logs Explorer shows no results instead of error when query fails,studio,medium,neutral,"When the logs query fails on local or self-hosted Studio, the Logs Explorer shows the empty ""no results"" state instead of an error."
+53103,Table Editor alters partial index expressions containing WHERE in generated DDL,studio,medium,neutral,The Table Editor's Definition view can silently change a partial expression index when the index key contains the text ` WHERE `.
+53085,PostgREST continues running and logging errors despite Data API being disabled,platform,medium,neutral,PostgREST keeps retrying and logging errors when the Data API is disabled
+53043,"Free-tier projects experienced prolonged, intermittent Postgres unresponsiveness without alerts.",platform,high,neutral,"Two Free-tier projects in ap-southeast-1 (Singapore), both Nano, became unresponsive on all data paths at the same time, recovered on their own after ~2.5 hours, then flapped (total outage, recovered-but-slow, total outage again) for another ~1.5 hours."
+53005,Database password validation fails in Safari on dashboard project creation,studio,medium,frustrated,"On the ""Create new project"" page in Safari, the Database Password field shows ""not secure enough"" for every password, so the project can't be created."
+52995,"Column editor strips [SENSITIVE] marker from any comment, corrupting data",studio,medium,neutral,This results in silent data loss/corruption of column comments.
+52985,Signup confirmation email not received for Purelymail addresses,auth,medium,neutral,The page displays: “Check your email. We sent you a link to finish signing up. It expires in 10 minutes.”
+52978,Card payment was declined during transaction.,platform,low,neutral,Cartrão recusado
+52752,Remote Control client hangs waiting for destructive SQL confirmation prompt,platform,medium,neutral,The execute_sql call hangs; nothing appears on the remote client.
+52739,Studio API returns success before MFA factor deletions complete,studio,medium,neutral,"The endpoint waits for all deletes and returns 200 only when they all succeed, or 400 with the error if one fails."
+52722,Studio shows error instead of empty state for new local Edge Functions project,studio,medium,neutral,"On a freshly initialized local project, the Edge Functions page in Studio shows ""Failed to retrieve edge functions"" instead of the empty state."
+52682,Node version mismatch causes pnpm install failures,docs,medium,neutral,"Your Node version is incompatible with ""astro@7.4.2(...)""."
+52657,"Project restore stuck, database inaccessible after reactivation attempt",platform,high,frustrated,"mon projet (référence : zglvqammekxauqmrufzv) est bloqué sur ""Coming up..."" depuis la tentative de réactivation, et que je ne peux plus accéder à la base de données."
+52636,"pg_cron functions lost permissions after upgrade, cannot delete jobs",database,medium,frustrated,SELECT cron.unschedule(20); → permission denied for table job
+52607,Studio pagination miscalculates offset due to hidden placeholder objects,studio,medium,neutral,Storage pagination calculates the next API offset from the number of visible items.
+52604,Folder download URLs in Storage fail to encode question marks in object names,storage,medium,neutral,"The request contains a literal `?`, which starts a query string."
+52593,Rename input only selects part of folder name containing dots,studio,medium,neutral,Observe that only `photos` is selected.
+52587,Custom PostgreSQL role authentication fails via Supavisor pooler,platform,medium,neutral,We are preparing a production application using a restricted custom PostgreSQL role and are unable to authenticate that role through Supavisor.
+52582,Outdated employee and country count statistics on the Supabase values page,docs,low,positive,Our team is now 60 people spread across 25 different countries.
+52571,"Function update corrupts scalar config_params values, losing quotes",database,medium,neutral,"Updating a function through `@supabase/pg-meta` (`pgMeta.functions.update()`, which backs Studio's function editor) re-emits each `config_params` entry read from `pg_proc.proconfig`."
+52565,Data API returns 401 JWT future error despite valid token,database,high,frustrated,"Supabase Auth returns HTTP 200, but the Data API consistently returns HTTP 401 with `PGRST303: JWT issued at future`."
+52554,Cannot save Disabled option for Supabase Assistant opt-in in organization settings,platform,medium,neutral,"I want to select Disabled, as I do not consent to sharing any database information with third-party AI providers."
+52550,Staging deployment blocked due to insufficient lock privileges on cron.job,platform,high,frustrated,My Fitterous project cannot complete its guarded staging installation/recovery procedure because the postgres role cannot acquire the required table lock on cron.job.
+52547,Docs and CLI config mismatch for secure password change setting,docs,medium,neutral,The docs describe `secure_password_change` as the reauthentication setting.
+52546,CLI config lacks key for current password requirement despite docs stating otherwise,docs,medium,neutral,"The setting that actually checks the current password, the dashboard's ""Require current password when updating"" (`GOTRUE_SECURITY_UPDATE_PASSWORD_REQUIRE_CURRENT_PASSWORD`), has no `config.toml` key, so it can't be enabled locally."
+52541,Authenticated Data API requests return 401 after successful sign-in,platform,high,frustrated,The RPC fails with 401/PGRST303.
+52538,iOS apps lose connection after 2‑3 minute idle due to HTTP/3 idle timeout,platform,medium,neutral,"When a NAT between the device and the edge forgets the UDP mapping before those 180 s, the pooled connection is dead and neither end knows."
+52537,Unexpected PostgreSQL database was created without known cause,platform,medium,neutral,"An unexpected PostgreSQL database named alpha_m9_phase1_test appeared in my Supabase project, ALPHA SOLUTION."
+52520,Bottom action buttons scroll out of view when selecting UPDATE or DELETE in storage policy,studio,low,positive,"When selecting UPDATE or DELETE under Allowed Operations, the Review button and other bottom action buttons move out of the visible area."
+52484,Password recovery rejects valid Gmail address with email_address_invalid error,auth,medium,neutral,An existing user with a valid Gmail address receives email_address_invalid when requesting a password reset.
+52479,Dashboard fails to create partitioned queue due to mismatched function parameters,studio,medium,neutral,Creating a partitioned queue from the dashboard fails with:
+52477,Unexpected database creation investigation request,database,medium,neutral,I need assistance investigating an unexpected database named alpha_m9_phase1_test in my Supabase project.
+52461,Hosted SQL Editor and MCP cannot authenticate to PostgreSQL,platform,medium,neutral,Both SQL execution paths fail before completing the query.
+52457,Managed postgres_exporter creates large temporary files on Free/Nano instances,platform,medium,neutral,Supabase's managed postgres_exporter repeatedly spills its pg_stat_statements monitoring queries to temporary files on a hosted Free/Nano instance.
+52430,Self-hosted images use unpatched Node.js vulnerable to CVE-2026-111497,self_hosted,high,neutral,"The current self-hosted/v0.8.3 `docker/docker-compose.yml` release pins container images built prior to the October 21, 2026 Node.js security patch for `CVE-2026-111497`."
+52401,User locked out of dashboard due to lost MFA device and no recovery codes,platform,high,frustrated,I am locked out of my Supabase dashboard because MFA is enabled on my account and I no longer have access to my authenticator app.
+52384,Documentation shows SMTP port as number but API expects string,docs,low,neutral,"The example API call using `curl` sends the port as a number, and the API returns an error:"
+52371,Database instance remains stuck in restarting state for over a day,database,high,frustrated,Database is still restarting after 1 day
+52346,"Self-hosted Envoy overrides function CORS, allowing all origins",self_hosted,medium,neutral,"So for `/functions/v1/*`, Envoy answers CORS preflights itself and adds `Access-Control-Allow-Origin` for any origin."
+52321,Free project stuck in WAL recovery due to disk full,platform,high,frustrated,Since 2026-10-26 12:20 UTC Postgres never comes up.
+52311,Markdown export truncates headings containing early [#...] tokens followed by brackets,docs,low,neutral,"Only an actual trailing `[#custom-id]` anchor at the end of a heading should be stripped, leaving headings that end with another bracketed segment intact."
+52304,Clarify contract and limits for Management API migration endpoint,docs,low,neutral,Please confirm the supported contract for `POST /v1/projects/{ref}/database/migrations` before a controlled migration of an existing non-production project.
+52296,PlanUpdateSidePanel runs subscription query despite BILLING_READ restriction,studio,medium,neutral,Happy to open a quick PR to gate the query in `PlanUpdateSidePanel` and align the check if that sounds good!
+52279,User requests feedback on new Explorer UI and Notebooks feature,studio,low,neutral,Any bugs or issues that you run into while using the Explorer or Notebooks
+52277,checkLinkFromBrowser falls back to full DOM on reference pages lacking articleSelector,docs,low,neutral,Happy to open a PR to scope non-guide docs pages to main in articleSelectorForPagePath if that's helpful!
+52272,Backspace in Command Menu search returns to root instead of deleting characters,studio,low,neutral,pressing `Backspace` to delete a character immediately pops the page back to the root Command Menu instead of deleting a character.
+52267,Password login fails with generic security check error,auth,medium,frustrated,Could not complete the security check. Please try again.
+52264,Dashboard lockout after email migration causing profile 404 and 500 errors,platform,high,frustrated,"Dashboard locked out: platform/profile 404 → 500 loop after email migration (paid Pro org, active projects)"
+52263,Cannot modify pg_net extension table permissions on hosted Supabase project,platform,medium,neutral,Could you please confirm:
+52256,"Cannot access Supabase dashboard due to 2FA, need recovery.",platform,high,neutral,I am unable to access the Supabase dashboard due to 2FA authentication screen.
+52234,Unable to log into Supabase dashboard with GitHub authentication,studio,medium,neutral,Can't sign into dashboard using github
+52225,Backup storage objects download fails with throttling error,platform,medium,frustrated,Failed to create storage archive: ThrottlerException: Too Many Requests
+52222,"Storage quota exceeded, dashboard stuck, cannot delete bucket objects",storage,high,frustrated,"The Storage dashboard is stuck loading, so I cannot access the ""gallery-photos"" bucket to remove old images."
+52219,"Cannot access Storage dashboard due to quota exceeded, need to delete bucket objects",storage,medium,neutral,"My project ""uvwarprsghwvrfmdaaqv"" is restricted because it exceeded the storage quota."
+52210,Unclear chore description with no actionable details,other,low,neutral,Bisidi calcul
+52202,Dashboard stuck loading with profile 404/409 errors,studio,high,neutral,GET https://api.supabase.com/platform/profile — 404 Not Found
+52200,"Project remains in ""Coming up..."" after attempting to resume from pause",platform,high,frustrated,"My project Sistema Maayan DEV has been stuck in the ""Coming up..."" status since I attempted to resume it on October 22, 2026, at approximately 7:35 PM (Brasília time, UTC-3)."
+52157,Missing details for build chore,other,low,neutral,build
+52155,Documentation needs improvement and clarification,docs,low,neutral,Is the documentation missing? Or is it confusing? Why is it confusing?
+52146,"User cannot log in, encountering an error.",auth,medium,neutral,Error Login In
+52133,Studio build fails on Windows due to cmd.exe parsing error,studio,medium,neutral,"""$SKIP_ASSET_UPLOAD"" was unexpected at this time."
+52112,User reports an unclear 'audit book' task without details,other,low,neutral,audit book
+52048,Concurrent deploy runs overwrite newer Edge Functions with older code,edge_functions,medium,frustrated,"Runs for consecutive pushes are not serialized or cancelled, so they overlap whenever pushes arrive less than one run apart."
+52022,Secret API keys are rejected with 401 Invalid API key errors,platform,medium,frustrated,Secret API keys return 401 Invalid API key
+52011,API gateway v2 adds ~5 s latency to browser RPC calls despite fast upstream response,platform,medium,neutral,"About 1 in 20 page loads, PostgREST RPC calls from the browser take 4.8–6.4 s end to end."
+51994,"Project ID changed after pause, data not saving to new ID, risk of loss",platform,high,frustrated,I'm really worried that I am going to lose my entire Project if Supabase deleted the old Project ID.
+51989,Cannot log into Supabase account; password reset email never arrives.,platform,medium,neutral,Invalid login credentials.
+51988,"Cannot log in with Google OAuth, receiving invalid credentials error",auth,medium,neutral,Invalid login credentials.
+51949,Cannot paste text into SQL Editor on iOS Safari,studio,medium,neutral,"On iOS Safari, the empty text box in the SQL Editor cannot receive pasted text."
+51916,Function config values with equals signs are truncated during introspection,platform,medium,neutral,The shared function introspection query in `packages/pg-meta/src/sql/functions.ts` truncates configuration values at the first equals sign **inside the value**.
+51894,User requests a full trading app specification and implementation guidance,other,low,neutral,مهم: لا تُعرض أسعار وهمية على أنها مباشرة، ولا يُفعّل استقبال
+51893,HTTP/2 connections close without response for function-generated 4xx errors,edge_functions,medium,neutral,"On hosted Edge Functions, some responses never reach HTTP/2 clients: the connection is closed before any response frame arrives."
+51892,PostgreSQL pooler authentication fails after password reset,database,medium,neutral,"FATAL: password authentication failed for user ""postgres"""
+51887,Payment attempts declined despite valid cards,platform,high,frustrated,What gives. I've spent over two hours dealing with this.  Not happy!
+51885,Project blocked by exceed_cached_egress_quota despite zero usage,platform,high,frustrated,exceed_cached_egress_quota
+51880,Shift+wheel fails to scroll code blocks horizontally at sheet edges,studio,medium,neutral,"Shift+wheel scrolls the code block horizontally, regardless of where the sheet is in its own scroll range."
+51879,SQL Editor row limit ignored for SELECT queries using CTEs,studio,medium,neutral,The SQL Editor's automatic row limit appears to be skipped for read-only `SELECT` queries that use Common Table Expressions (CTEs) and begin with `WITH`.
+51877,"Studio MCP endpoint lacks authentication, allowing arbitrary SQL execution.",self_hosted,high,neutral,The handler in `/api/mcp/index.ts` has **zero authentication checks**.
+51876,Unauthenticated API exposes JWT secret and service role keys,self_hosted,high,neutral,"The endpoint `/api/platform/projects/[ref]/settings` returns sensitive project settings, including the master `jwt_secret`, database connection credentials (`db_host`, `db_port`, `db_user`), and both `service_role` and `anon` API keys."
+51875,Unauthenticated edge function test endpoint allows SSRF attacks,studio,high,neutral,The route does not implement any authentication or session verification (`apiAuthenticate` or `apiWrapper` is not used).
+51874,Documentation needs improvement with added link and clearer explanations,docs,low,neutral,Add a link to the page which needs improvement (if relevant)
+51872,Pinned OpenAI model version is deprecated and needs updating to a supported replacement.,other,low,neutral,"OpenAI shuts that snapshot down on January 14, 2027 (https://developers.openai.com/api/docs/deprecations), after which these commands fail."
+51868,User submitted empty bug report template without details,other,low,neutral,A clear and concise description of what the bug is.
+51836,SQL Editor auto-limit corrupts queries with LIMIT ALL or LIMIT NULL,studio,medium,neutral,"With automatic row limiting enabled, SQL Editor changes a valid query containing `LIMIT ALL` or `LIMIT NULL` into invalid SQL."
+51827,Table Editor rounds high-precision numeric filter values causing mismatched results,studio,medium,frustrated,"Certain Table Editor operations convert user-entered high-precision numeric/decimal filter values before generating SQL queries, causing precision loss."
+51761,Dashboard UI shows no users despite existing Auth users,studio,medium,neutral,The Dashboard displays “No users in your project” even though the database and Auth Admin API return 6 users.
+51757,"API domain not resolving, causing authentication failures",platform,high,neutral,"However, the API domain is not resolving consistently."
+51656,"Lost dashboard access after changing GitHub email, locked out of organization.",platform,high,frustrated,Failed to retrieve account information. Error: User's profile not found.
+51639,User cannot access an existing Supabase project and needs account recovery.,platform,medium,neutral,I am trying to recover access to an existing Supabase project used for a golf scoring application.
+51638,Need guidance on capturing and sanitizing HAR files for debugging,docs,low,neutral,"Before sending the HAR file, please make sure to remove any sensitive data, such as passwords, from the HAR file using your favourite text editor."
+51629,Realtime subscriptions experience long connection delays and timeouts,platform,medium,neutral,"ErrorOnRpcCall: %{ error: :timeout, mod: Extensions.PostgresCdcRls, func: :create_subscription, target: :""realtime@2600:1f10:4c1b:cc00:cad0:41f6:ecfe:66a7"" }"
+51618,Envoy default timeout cuts off storage downloads and long Studio queries,self_hosted,high,neutral,Storage downloads that take longer than 30s get cut off but still return `200`.
+51615,Unable to complete payment for the PRO plan,platform,medium,frustrated,Não estou conseguindo realizar o pagamento do plano PRO
+51595,User requests recovery of accidentally deleted Supabase project,platform,high,neutral,"I accidentally deleted my Supabase project today, October 13, 2026, and I need help recovering it if there is any possible way."
+51592,User submitted an empty bug report template without details.,other,low,neutral,A clear and concise description of what the bug is.
+51574,Table Editor deletes unintended rows when using composite primary keys,studio,medium,neutral,"In the Table Editor, selecting several rows in a table with a composite primary key and deleting them can delete rows that were never selected."
+51562,Project stuck with unreachable database after failed pause/restart attempts,platform,high,frustrated,Dashboard cannot read the Postgres version or database size (connect ECONNREFUSED).
+51560,Unable to move foreign table to private schema,database,low,neutral,"ALTER FOREIGN TABLE public.""KSL"" SET SCHEMA private;"
+51545,Auth endpoints return HTTP 500 due to NULL confirmation_token handling,auth,medium,neutral,Multiple Supabase Auth operations return HTTP 500 errors.
+51536,User cannot access their Supabase dashboard,studio,low,neutral,i cant excess my desboiard
+51535,Edge function redeploys lose custom secrets on branch-action sync,edge_functions,medium,frustrated,"When that sync redeploys an edge function, the new deployment starts without the project's custom edge-function secrets in its environment"
+51533,Intermittent Auth token and database connection timeouts in eu-west-1 region,platform,medium,neutral,Our production application is experiencing intermittent Supabase Auth and database connectivity failures.
+51532,Cannot sign in because required MFA code is missing,platform,medium,neutral,I am unable to sign in to my Supabase account because the login page asks for an MFA code generated by “App 522.”
+51525,Dashboard mislabels system roles and shows Delete option for postgres,studio,low,neutral,The hosted Dashboard's Database → Roles page places `postgres` and `supabase_privileged_role` under “Other database roles.”
+51515,User cannot access a project and needs status confirmation,platform,medium,neutral,You do not have access to this project.
+51510,sb_secret keys cause tenfold higher CPU usage than legacy service_role keys,platform,medium,neutral,"On a Free-plan project, Data API requests authenticated with the new secret key (`sb_secret_…`) use roughly ten times as much instance CPU as the same requests with the legacy `service_role` key."
+51502,Studio bug reported with no details,studio,high,frustrated,URGENT: SupaBase Bug report
+51488,Billing restriction not lifted after new cycle despite zero egress usage.,platform,high,frustrated,"New billing cycle started 09 Oct, cached egress shows 0 / 5 GB, but the organization is still restricted with 402."
+51441,Unexpected JWT invalidation logs user out during active editing,auth,medium,frustrated,Sent to log in page while I'm actively typing!!
+51438,AI rename generates title but does not update the Name field in the dialog,studio,medium,neutral,"Loading finishes, but the Name field remains unchanged."
+51436,Management API logs endpoint returns errors and missing source_name field,platform,medium,neutral,The new endpoint doesn't behave the way the migration guide describes.

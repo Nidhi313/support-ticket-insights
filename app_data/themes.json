@@ -1,0 +1,218 @@
+[
+  {
+    "rank": 1,
+    "cluster_id": 4,
+    "size": 51,
+    "avg_urgency": 2.27,
+    "pct_high": 33,
+    "score": 116.0,
+    "name": "Login failures across auth methods",
+    "summary": "Users cannot log in via various authentication flows, encountering 401 or invalid credential errors, which blocks access to their projects and data.",
+    "suggested_fix": "Add detailed error handling and clearer messages for failed auth requests, and update the docs with troubleshooting steps for common login errors.",
+    "example_numbers": [
+      52541,
+      52234,
+      51988
+    ],
+    "closest_numbers": [
+      52541,
+      52234,
+      51989,
+      51988,
+      52022,
+      54075,
+      54228,
+      51757,
+      53828,
+      53423
+    ],
+    "log": {
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 541,
+      "output_tokens": 157,
+      "latency_ms": 1371,
+      "valid": true,
+      "retried": false
+    }
+  },
+  {
+    "rank": 2,
+    "cluster_id": 1,
+    "size": 46,
+    "avg_urgency": 2.37,
+    "pct_high": 46,
+    "score": 109.0,
+    "name": "Quota limits block projects",
+    "summary": "Users encounter project or storage operations failing because quota checks trigger errors even when usage appears zero, halting development.",
+    "suggested_fix": "Add a clearer error message and automatic quota bypass for zero\u2011usage cases, and update docs with troubleshooting steps.",
+    "example_numbers": [
+      51885,
+      52222,
+      52219
+    ],
+    "closest_numbers": [
+      51885,
+      51562,
+      52222,
+      53114,
+      54357,
+      52321,
+      52219,
+      53085,
+      53112,
+      51618
+    ],
+    "log": {
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 1162,
+      "output_tokens": 319,
+      "latency_ms": 1231,
+      "valid": true,
+      "retried": true
+    }
+  },
+  {
+    "rank": 3,
+    "cluster_id": 0,
+    "size": 67,
+    "avg_urgency": 1.4,
+    "pct_high": 0,
+    "score": 94.0,
+    "name": "Documentation examples fail",
+    "summary": "Users encounter broken code or config snippets in the docs, causing errors and wasted time when they try to follow the examples.",
+    "suggested_fix": "Add automated tests that run all documentation code snippets and config examples against the current SDK versions, updating any failing examples before release.",
+    "example_numbers": [
+      53776,
+      54580,
+      54698
+    ],
+    "closest_numbers": [
+      53776,
+      53338,
+      54580,
+      53281,
+      54180,
+      54698,
+      52546,
+      54582,
+      54038,
+      54290
+    ],
+    "log": {
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 561,
+      "output_tokens": 153,
+      "latency_ms": 823,
+      "valid": true,
+      "retried": false
+    }
+  },
+  {
+    "rank": 4,
+    "cluster_id": 5,
+    "size": 47,
+    "avg_urgency": 1.7,
+    "pct_high": 2,
+    "score": 80.0,
+    "name": "Table Editor metadata bugs",
+    "summary": "Users encounter incorrect behavior in the Table Editor, such as wrong identity options, accidental row deletions, and leaking sensitive column data, which leads to data integrity issues and security concerns.",
+    "suggested_fix": "Add comprehensive validation and sanitization for column metadata in the Table Editor and update the UI to hide or mask sensitive information by default.",
+    "example_numbers": [
+      54209,
+      51574,
+      54807
+    ],
+    "closest_numbers": [
+      54209,
+      51574,
+      54807,
+      53764,
+      54166,
+      54683,
+      51836,
+      53925,
+      54641,
+      53731
+    ],
+    "log": {
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 543,
+      "output_tokens": 167,
+      "latency_ms": 841,
+      "valid": true,
+      "retried": false
+    }
+  },
+  {
+    "rank": 5,
+    "cluster_id": 2,
+    "size": 42,
+    "avg_urgency": 1.57,
+    "pct_high": 7,
+    "score": 66.0,
+    "name": "Empty bug report submissions",
+    "summary": "Users submit bug reports with no description or details, leaving the team unable to diagnose or prioritize the issue.",
+    "suggested_fix": "Add required fields and validation to the bug report template that prevent submission until a description is provided, and display a helpful prompt explaining why details are needed.",
+    "example_numbers": [
+      53395,
+      51592,
+      53780
+    ],
+    "closest_numbers": [
+      51502,
+      53395,
+      51592,
+      53780,
+      51868,
+      53391,
+      53942,
+      54248,
+      52112,
+      53643
+    ],
+    "log": {
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 512,
+      "output_tokens": 148,
+      "latency_ms": 1274,
+      "valid": true,
+      "retried": false
+    }
+  },
+  {
+    "rank": 6,
+    "cluster_id": 3,
+    "size": 18,
+    "avg_urgency": 1.94,
+    "pct_high": 11,
+    "score": 35.0,
+    "name": "Edge function latency spikes",
+    "summary": "Users experience sudden large delays in Edge Function responses, causing time\u2011outs and a poor user experience.",
+    "suggested_fix": "Add detailed latency monitoring and implement automatic back\u2011off/retry with clearer error messages for functions that exceed a 2\u202fs threshold.",
+    "example_numbers": [
+      53785,
+      54668,
+      51893
+    ],
+    "closest_numbers": [
+      53785,
+      53601,
+      54668,
+      52048,
+      54579,
+      54066,
+      51875,
+      51893,
+      52722,
+      52011
+    ],
+    "log": {
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 560,
+      "output_tokens": 177,
+      "latency_ms": 654,
+      "valid": true,
+      "retried": false
+    }
+  }
+]

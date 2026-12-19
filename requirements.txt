@@ -1,0 +1,7 @@
+# Runtime deps for src/sti/app.py only (pinned to the versions tested locally).
+# altair ships with streamlit. No torch / sentence-transformers / datasets / pytest.
+streamlit==1.68.0
+pandas==3.1.2
+pydantic==2.14.4
+openai==3.66.0
+python-dotenv==1.2.4
